@@ -528,8 +528,8 @@ window.__gcSupabaseClient = supabaseClient;
 return supabaseClient;
 }
 const saved = getSavedSupabaseConfig();
-const url = (document.getElementById('sbUrlInput')?.value || '').trim() || saved?.url || PORTAL_SUPABASE_URL;
-const key = window.SUPABASE_ANON_KEY || (document.getElementById('sbKeyInput')?.value || '').trim() || saved?.key || '';
+const url = 'https://eylykdtqfauqixfztonh.supabase.co';
+const key = 'PASTE_YOUR_PUBLISHABLE_KEY_HERE';
 if (!url || !key || !window.supabase?.createClient) return null;
 
 const client = window.supabase.createClient(url, key, {
